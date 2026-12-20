@@ -13,7 +13,7 @@ O mesmo editor clássico de sempre — visual, atalhos e comportamento praticame
 original, sem redesign — empacotado num único arquivo (`WorldEditor.exe`), sem precisar instalar
 nada, com um conjunto de correções em cima do binário original para:
 
-- Abrir mapas de clients modernos (era "Trust Mu"/S21 e derivados), que usam formatos de
+- Abrir mapas de clients modernos, que usam formatos de
   criptografia que o editor original de 2010 não conhecia.
 - Suportar modelos `.bmd` em versões mais novas (v14/v15), além das originais.
 - Ler corretamente `.bmd`/texturas/atributos de terreno que vêm protegidos por uma camada extra de
